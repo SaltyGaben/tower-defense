@@ -1,0 +1,62 @@
+[gd_scene load_steps=8 format=3 uid="uid://s8hqatd14ayu"]
+
+[ext_resource type="Script" uid="uid://8mvxt72tsep2" path="res://scripts/UI/hud.gd" id="1_64ctp"]
+[ext_resource type="FontFile" uid="uid://dwhefvwecfpm2" path="res://fonts/KiwiSoda.ttf" id="2_bytes"]
+[ext_resource type="Texture2D" uid="uid://c3yorc5ugsmd3" path="res://art/HealthBar.png" id="3_2o5uh"]
+[ext_resource type="PackedScene" uid="uid://csjvshbe5eoim" path="res://UI/cards.tscn" id="4_b1lf8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1lf8"]
+atlas = ExtResource("3_2o5uh")
+region = Rect2(0, 50, 350, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnl6m"]
+atlas = ExtResource("3_2o5uh")
+region = Rect2(0, 0, 350, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2o5uh"]
+atlas = ExtResource("3_2o5uh")
+region = Rect2(0, 100, 350, 50)
+
+[node name="HUD" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_64ctp")
+
+[node name="HealthLabel" type="Label" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -389.0
+offset_bottom = 78.0
+grow_horizontal = 0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_bytes")
+theme_override_font_sizes/font_size = 70
+text = "Health:"
+
+[node name="XPLabel" type="Label" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -389.0
+offset_top = 83.0
+offset_bottom = 161.0
+grow_horizontal = 0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_bytes")
+theme_override_font_sizes/font_size = 70
+text = "Level: "
+
+[node name="XPBar" type="TextureProgressBar" parent="."]
+offset_left = 1531.0
+offset_top = 163.0
+offset_right = 1881.0
+offset_bottom = 213.0
+scale = Vector2(0.9, 0.9)
+value = 50.0
+texture_under = SubResource("AtlasTexture_b1lf8")
+texture_over = SubResource("AtlasTexture_rnl6m")
+texture_progress = SubResource("AtlasTexture_2o5uh")
+tint_progress = Color(1.6364455e-06, 0.81929874, 0.23861098, 1)
+
+[node name="Cards" parent="." instance=ExtResource("4_b1lf8")]
+visible = false

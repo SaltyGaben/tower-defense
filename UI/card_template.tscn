@@ -1,0 +1,68 @@
+[gd_scene load_steps=4 format=3 uid="uid://dsqinghwq3nhx"]
+
+[ext_resource type="Texture2D" uid="uid://chffur288o58p" path="res://art/cards/card.png" id="1_mfxb2"]
+[ext_resource type="Script" uid="uid://b073b8os3gsnn" path="res://scripts/UI/card_template.gd" id="1_tt8iw"]
+[ext_resource type="FontFile" uid="uid://dwhefvwecfpm2" path="res://fonts/KiwiSoda.ttf" id="2_tt8iw"]
+
+[node name="CardTemplate" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 245.0
+offset_bottom = 419.0
+script = ExtResource("1_tt8iw")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -257.14285
+offset_right = 180.0
+offset_bottom = 257.14285
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_mfxb2")
+expand_mode = 1
+
+[node name="CardDescriptionLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.5
+offset_top = 132.5
+offset_right = 93.5
+offset_bottom = 185.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_tt8iw")
+theme_override_font_sizes/font_size = 10
+text = " Testing Testing Testing Testing  Testing Testing Testing Testing  Testing Testing Testing Testing  Testing Testing Testing Testing  Testing Testing Testing"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="CardTitleLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.5
+offset_top = -185.5
+offset_right = 92.5
+offset_bottom = -154.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_tt8iw")
+theme_override_font_sizes/font_size = 28
+text = "Testing"
+horizontal_alignment = 1
+vertical_alignment = 1

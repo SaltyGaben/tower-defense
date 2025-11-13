@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://btbprf2nqa73u"]
+
+[ext_resource type="Script" uid="uid://vm8scfa4ctyv" path="res://scripts/UI/xp_text.gd" id="1_3xxux"]
+[ext_resource type="FontFile" uid="uid://dwhefvwecfpm2" path="res://fonts/KiwiSoda.ttf" id="1_68kgr"]
+
+[node name="XpText" type="Label"]
+theme_override_fonts/font = ExtResource("1_68kgr")
+theme_override_font_sizes/font_size = 25
+script = ExtResource("1_3xxux")

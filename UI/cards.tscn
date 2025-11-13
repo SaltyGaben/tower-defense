@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://csjvshbe5eoim"]
+
+[ext_resource type="Script" uid="uid://dg4f3y6w3v8du" path="res://scripts/UI/cards.gd" id="1_rdli8"]
+
+[node name="Cards" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_rdli8")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 0.3254902)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_constants/separation = 500
+alignment = 1

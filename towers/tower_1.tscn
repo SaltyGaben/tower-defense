@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://dbbnwuwo46yn"]
+
+[ext_resource type="Texture2D" uid="uid://p60xj8mo8k88" path="res://art/icon.svg" id="1_fhbe6"]
+[ext_resource type="Script" uid="uid://5kfuaigdwj30" path="res://scripts/towers/tower_1.gd" id="1_n4pgw"]
+[ext_resource type="PackedScene" uid="uid://bdkk6hachpghs" path="res://projectiles/projectile_1.tscn" id="2_inwxo"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n4pgw"]
+
+[node name="Tower1" type="Area2D"]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_n4pgw")
+damage = 2.0
+projectile_scene = ExtResource("2_inwxo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_fhbe6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_n4pgw")
+
+[node name="ShootTimer" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true

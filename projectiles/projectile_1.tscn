@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bdkk6hachpghs"]
+
+[ext_resource type="Texture2D" uid="uid://q27dmj4mw5f5" path="res://art/projectile_1.png" id="1_efxuv"]
+[ext_resource type="Script" uid="uid://chppsihhuoeth" path="res://projectiles/projectile_1.gd" id="1_r5dh4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_efxuv"]
+radius = 9.0
+
+[node name="Projectile1" type="Area2D"]
+collision_layer = 8
+collision_mask = 4
+script = ExtResource("1_r5dh4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_efxuv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_efxuv")
