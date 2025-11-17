@@ -25,9 +25,8 @@ func on_level_up(level: int):
 		get_tree().paused = true
 		print("level up")
 		cards_ui.show_cards()
-		
 
 func _on_upgrade_selected(upgrade_id: String):
 	print("Upgrade chosen:", upgrade_id)
+	UpgradeManager.apply_upgrade(upgrade_id)
 	get_tree().paused = false
-	# Later you’ll apply this upgrade here (e.g. modify PlayerStats or tower stats)

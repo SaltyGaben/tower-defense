@@ -18,6 +18,7 @@ config/icon="res://art/icon.svg"
 [autoload]
 
 PlayerStats="*res://scripts/autoload/player_stats.gd"
+UpgradeManager="*res://data/upgrade_manager.gd"
 
 [display]
 

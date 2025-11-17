@@ -12,7 +12,6 @@ extends Node2D
 @export var starting_health: int = 10
 
 var health: int
-var experience: int = 0
 var enemies_spawned: int = 0
 
 func _ready():
